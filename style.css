@@ -288,3 +288,13 @@ body.is-error>header,body.is-error>main,body.is-error>footer,body.is-error>.stic
 @media (max-width:899px){
   .quote em,.quote.ox em,.ox .quote em{text-decoration:none;color:var(--ink)}
 }
+
+/* Сюрприз для Каріни (только ?for=karina): кадр «Це ти» и открытка перед подвалом */
+.fr--you{cursor:default}
+.you-note{position:absolute;left:4px;bottom:-6px;transform:translateY(100%) rotate(-3deg);transform-origin:left top;white-space:nowrap;z-index:4;font:600 clamp(18px,4.6vw,26px)/1 'Caveat',cursive;color:#c0392b}
+.sheet:has(.fr--you){padding-bottom:46px}
+.gift{background:var(--bone);padding:72px max(5vw,16px) 88px;display:flex;justify-content:center}
+.gift .card{position:relative;max-width:520px;width:100%;background:#fbf8f2;padding:44px 30px 30px;transform:rotate(-1.6deg);box-shadow:0 2px 3px rgba(0,0,0,.12),0 24px 48px -28px rgba(0,0,0,.55)}
+.gift .tape{position:absolute;top:-14px;left:50%;width:120px;height:30px;transform:translateX(-50%) rotate(3deg);background:rgba(222,205,160,.75)}
+.gift-note{margin:0;font:600 clamp(28px,6.4vw,38px)/1.18 'Caveat',cursive;color:#b83228}
+.gift-sign{margin:18px 0 0;text-align:right;font:600 clamp(24px,5.4vw,32px)/1 'Caveat',cursive;color:var(--ink)}

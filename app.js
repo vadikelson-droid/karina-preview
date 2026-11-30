@@ -199,6 +199,34 @@
     circle2: 'M30 12C52 2 90 12 93 44c3 30-20 50-47 49C20 92 5 72 8 46 10 26 26 12 46 10c10-1 20 1 26 4',
     tick: 'M58 78l12 12c6-16 14-30 26-42'
   };
+  /* ---------- сюрприз для Каріни: только по ссылке ?for=karina, обычные посетители его не видят ---------- */
+  var SURPRISE = /[?&]for=karina(?:&|$)/i.test(location.search);
+  var GIFT = {
+    ua: { you: 'Це ти — найкращий кадр', note: 'Каріно, це твій новий дім в інтернеті. Знімай — ми подбаємо про решту.', sign: '— Вадим' },
+    en: { you: "That's you — the best shot", note: "Karina, this is your new home on the internet. You shoot — we'll take care of the rest.", sign: '— Vadim' }
+  };
+  function youFrame() {
+    if (!SURPRISE) return '';
+    var g = GIFT[LANG] || GIFT.ua, photo = (DATA.about && DATA.about.photo) || 'karina_about.jpg';
+    return '<div class="fr fr--you" data-mark aria-label="' + esc(g.you) + '">' +
+      '<span class="ed" aria-hidden="true"><b>KODAK 400TX</b></span>' + img(photo, g.you, true) +
+      '<span class="no" aria-hidden="true"><b>★</b><b>▸ ★A</b></span>' +
+      '<svg class="mk" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="' + MARKS.circle + '"/></svg>' +
+      '<span class="you-note">' + esc(g.you) + '</span></div>';
+  }
+  function rGift() {
+    var box = $('#gift');
+    if (!SURPRISE) { if (box) box.remove(); return; }
+    if (!box) {
+      box = d.createElement('section'); box.id = 'gift'; box.className = 'gift';
+      $('#footer').parentNode.insertBefore(box, $('#footer'));
+      var f = d.createElement('link'); f.rel = 'stylesheet';
+      f.href = 'https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap'; d.head.appendChild(f);
+    }
+    var g = GIFT[LANG] || GIFT.ua;
+    box.innerHTML = '<div class="card rv"><span class="tape" aria-hidden="true"></span><p class="gift-note">' + esc(g.note) + '</p><p class="gift-sign">' + esc(g.sign) + '</p></div>';
+  }
+
   function rWork() {
     var g = DATA.gallery || [], n = 0, any = false;
     var frames = g.map(function (f, i) {
@@ -217,7 +245,7 @@
       '<div class="st__text">' + no(U('portfolio'), U('sheetNo')) + heading('h2', U('workTitle'), 'words', ' id="pf-h"') +
       '<p class="st__lede rv">' + rich(U('workLede')) + '</p></div>' +
       '<div class="st__media pd"><div class="sheet rv"><div class="sheet-info"><span>' + esc(P('name')) + '</span><span>Kodak 400TX · ' + esc(P('city')) + '</span></div>' +
-      '<div class="grid">' + frames + '</div></div>' +
+      '<div class="grid">' + frames + youFrame() + '</div></div>' +
       (any ? '<p class="legend"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M22 2C10 0 2 5 2 11s7 9 15 9 15-3 15-9S26 1 15 3"/></svg>' + esc(U('legend')) + '</p>' : '') +
       '</div>';
   }
@@ -321,7 +349,7 @@
 
   function render() {
     rMeta(); rStatic(); rHero(); rStatements(); rQuote(); rWork(); rAbout();
-    rServices(); rPrices(); rProcess(); rFaq(); rContact(); rFooter(); rBookLinks();
+    rServices(); rPrices(); rProcess(); rFaq(); rContact(); rGift(); rFooter(); rBookLinks();
     fitAll();
   }
 
