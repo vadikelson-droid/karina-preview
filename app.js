@@ -419,6 +419,12 @@
   });
 
   /* ---------- global events ---------- */
+  // Касание пальцем: язык меняем сразу на отпускании, не дожидаясь click (он мог уйти в заголовок под кнопкой).
+  d.addEventListener('pointerup', function (e) {
+    if (!DATA || !e.target.closest) return;
+    var el = e.target.closest('[data-lang]');
+    if (el) setLang(el.getAttribute('data-lang'), el);
+  });
   d.addEventListener('click', function (e) {
     if (!DATA || !e.target.closest) return;
     var t = e.target, el;

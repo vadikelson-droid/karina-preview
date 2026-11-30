@@ -281,3 +281,10 @@ body.is-error>header,body.is-error>main,body.is-error>footer,body.is-error>.stic
   .quote .fitbox .fit::after{content:" "}
   .st__text p:not(.meta):not(.st__no){font-size:clamp(18px,1.3vw,23px);max-width:34ch}
 }
+
+/* lang-switch поверх огромного имени, чтобы касание доходило до кнопки */
+[data-lang-switch]{position:relative;z-index:30}
+/* Цитата на телефоне: подчёркивание «моменту» лезло на следующую строку, выделяем цветом */
+@media (max-width:899px){
+  .quote em,.quote.ox em,.ox .quote em{text-decoration:none;color:var(--ink)}
+}

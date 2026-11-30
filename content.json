@@ -7,19 +7,19 @@
   },
 
   "profile": {
-    "ua": { "name": "Каріна Захараш", "city": "Київ", "tagline": "Фешн та едиторіал фотографія" },
-    "en": { "name": "Karina Zakharash", "city": "Kyiv", "tagline": "Fashion & Editorial Photography" }
+    "ua": { "name": "Каріна Захараш", "city": "Україна та Європа", "tagline": "Фешн та едиторіал фотографія" },
+    "en": { "name": "Karina Zakharash", "city": "Ukraine & Europe", "tagline": "Fashion & Editorial Photography" }
   },
 
   "seo": {
     "ua": {
-      "title": "Каріна Захараш — фешн та едиторіал фотограф, Київ",
-      "description": "Без постановок. З характером. Каріна Захараш — фешн та едиторіал фотограф у Києві: портфоліо, процес зйомки, вартість і контакти.",
+      "title": "Каріна Захараш — фешн та едиторіал фотограф",
+      "description": "Без постановок. З характером. Каріна Захараш — фешн та едиторіал фотограф: портфоліо, процес зйомки, вартість і контакти.",
       "jobTitle": "Фешн та едиторіал фотограф"
     },
     "en": {
-      "title": "Karina Zakharash — Fashion & Editorial Photographer, Kyiv",
-      "description": "No staging. All character. Karina Zakharash is a fashion and editorial photographer in Kyiv — portfolio, process, pricing and booking.",
+      "title": "Karina Zakharash — Fashion & Editorial Photographer",
+      "description": "No staging. All character. Karina Zakharash is a fashion and editorial photographer in Ukraine — portfolio, process, pricing and booking.",
       "jobTitle": "Fashion & editorial photographer"
     }
   },
@@ -157,8 +157,8 @@
       "en": { "q": "How do I book a shoot?", "a": "Message me on Telegram or Instagram. We talk through the concept and I send you a contract. The date is secured once it's signed and the 30% deposit is paid — after that, I don't take other requests for that slot." }
     },
     {
-      "ua": { "q": "Студія, локація чи виїзд?", "a": "Працюю у студіях Києва, на локаціях по місту, виїжджаю по Україні та Європі. Для едиторіал-зйомок можу запропонувати референсні локації — вулиці старого Парижа, музейні зали, дзеркальні зали. Для лукбука зазвичай беремо нейтральну студію або фірмовий простір бренду." },
-      "en": { "q": "Studio, location or travel?", "a": "I work in Kyiv studios and on locations around the city, and I travel across Ukraine and Europe. For editorials I can suggest reference locations — old Paris streets, museum halls, mirrored rooms. Lookbooks usually happen in a neutral studio or in the brand's own space." }
+      "ua": { "q": "Студія, локація чи виїзд?", "a": "Працюю по всій Україні: у студіях, на локаціях і з виїздом, а також у Європі. Для едиторіал-зйомок можу запропонувати референсні локації — вулиці старого Парижа, музейні зали, дзеркальні зали. Для лукбука зазвичай беремо нейтральну студію або фірмовий простір бренду." },
+      "en": { "q": "Studio, location or travel?", "a": "I work all over Ukraine, in studios, on location and on the road, and across Europe. For editorials I can suggest reference locations — old Paris streets, museum halls, mirrored rooms. Lookbooks usually happen in a neutral studio or in the brand's own space." }
     },
     {
       "ua": { "q": "Через скільки часу будуть готові фото?", "a": "Відбір для едиторіалу — 1–3 дні, повна галерея 1–2 тижні. Лукбук бренду — повна добірка за 2–3 тижні. Весільний день — прев'ю за 7 днів, повна галерея 4–6 тижнів. Якщо потрібно швидко в редакцію — можу пришвидшити." },
@@ -196,7 +196,7 @@
       "langGroup": "Мова сайту",
       "langUa": "Українська",
       "langEn": "Англійська",
-      "heroH1": "Каріна Захараш — фешн та едиторіал фотограф, Київ",
+      "heroH1": "Каріна Захараш — фешн та едиторіал фотограф",
       "heroLine": "фото з характером",
       "book": "Записатися",
       "manifest": "Маніфест",
@@ -238,7 +238,7 @@
       "langGroup": "Site language",
       "langUa": "Ukrainian",
       "langEn": "English",
-      "heroH1": "Karina Zakharash — fashion and editorial photographer, Kyiv",
+      "heroH1": "Karina Zakharash — fashion and editorial photographer",
       "heroLine": "photos with character",
       "book": "Book a shoot",
       "manifest": "Manifesto",
