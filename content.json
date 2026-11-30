@@ -5,12 +5,18 @@
     "email": "karina.zakharash@gmail.com",
     "whatsapp": ""
   },
-
   "profile": {
-    "ua": { "name": "Каріна Захараш", "city": "Україна та Європа", "tagline": "Фешн та едиторіал фотографія" },
-    "en": { "name": "Karina Zakharash", "city": "Ukraine & Europe", "tagline": "Fashion & Editorial Photography" }
+    "ua": {
+      "name": "Каріна Захараш",
+      "city": "Україна та Європа",
+      "tagline": "Фешн та едиторіал фотографія"
+    },
+    "en": {
+      "name": "Karina Zakharash",
+      "city": "Ukraine & Europe",
+      "tagline": "Fashion & Editorial Photography"
+    }
   },
-
   "seo": {
     "ua": {
       "title": "Каріна Захараш — фешн та едиторіал фотограф",
@@ -23,51 +29,111 @@
       "jobTitle": "Fashion & editorial photographer"
     }
   },
-
   "hero": {
     "photo": "karina_hero.jpg",
-    "ua": { "alt": "Фотограф Каріна Захараш у чорному жакеті з камерою в студії" },
-    "en": { "alt": "Photographer Karina Zakharash in a black jacket with a camera in the studio" }
+    "ua": {
+      "alt": "Фотограф Каріна Захараш у чорному жакеті з камерою в студії"
+    },
+    "en": {
+      "alt": "Photographer Karina Zakharash in a black jacket with a camera in the studio"
+    }
   },
-
   "statements": [
     {
-      "ua": { "title": "Без|постановок.", "text": "Мінімум постановки. Я не вигадую вам поз — я ловлю те, що відбувається насправді." },
-      "en": { "title": "No|staging.", "text": "Minimal direction. I don't invent poses for you — I catch what is really happening." },
+      "ua": {
+        "title": "Без|постановок.",
+        "text": "Мінімум постановки. Я не вигадую вам поз — я ловлю те, що відбувається насправді."
+      },
+      "en": {
+        "title": "No|staging.",
+        "text": "Minimal direction. I don't invent poses for you — I catch what is really happening."
+      },
       "photos": [
-        { "file": "karriladdy_13.jpg",
-          "ua": { "alt": "Чорно-білий крупний портрет з напруженим поглядом", "cap": "Портрет · ч/б" },
-          "en": { "alt": "Black-and-white close-up portrait with an intense gaze", "cap": "Portrait · B&W" } },
-        { "file": "karriladdy_41.jpg",
-          "ua": { "alt": "Чорно-біла едиторіал-зйомка: модель у білому костюмі з рюшами на темному тлі", "cap": "Едиторіал" },
-          "en": { "alt": "Black-and-white editorial: a model in a white ruffled suit against a dark backdrop", "cap": "Editorial" } },
-        { "file": "karriladdy_09.jpg",
-          "ua": { "alt": "Чорно-білий вуличний кадр під аркою", "cap": "Вулиця" },
-          "en": { "alt": "Black-and-white street shot beneath an archway", "cap": "Street" } }
+        {
+          "file": "karriladdy_13.jpg",
+          "ua": {
+            "alt": "Чорно-білий крупний портрет з напруженим поглядом",
+            "cap": "Портрет · ч/б"
+          },
+          "en": {
+            "alt": "Black-and-white close-up portrait with an intense gaze",
+            "cap": "Portrait · B&W"
+          }
+        },
+        {
+          "file": "karriladdy_41.jpg",
+          "ua": {
+            "alt": "Чорно-біла едиторіал-зйомка: модель у білому костюмі з рюшами на темному тлі",
+            "cap": "Едиторіал"
+          },
+          "en": {
+            "alt": "Black-and-white editorial: a model in a white ruffled suit against a dark backdrop",
+            "cap": "Editorial"
+          }
+        },
+        {
+          "file": "karriladdy_09.jpg",
+          "ua": {
+            "alt": "Чорно-білий вуличний кадр під аркою",
+            "cap": "Вулиця"
+          },
+          "en": {
+            "alt": "Black-and-white street shot beneath an archway",
+            "cap": "Street"
+          }
+        }
       ]
     },
     {
-      "ua": { "title": "З харак-|тером.", "text": "Колір, жест, погляд. Кадр має говорити голосно — навіть коли людина мовчить." },
-      "en": { "title": "All|character.", "text": "Colour, gesture, a look. A frame should speak loudly — even when the person says nothing." },
+      "ua": {
+        "title": "З харак-|тером.",
+        "text": "Колір, жест, погляд. Кадр має говорити голосно — навіть коли людина мовчить."
+      },
+      "en": {
+        "title": "All|character.",
+        "text": "Colour, gesture, a look. A frame should speak loudly — even when the person says nothing."
+      },
       "photos": [
-        { "file": "karriladdy_38.jpg",
-          "ua": { "alt": "Фешн-зйомка на червоному тлі, модель у шкірі", "cap": "Фешн" },
-          "en": { "alt": "Fashion shoot against a red backdrop, model in leather", "cap": "Fashion" } },
-        { "file": "karriladdy_35.jpg",
-          "ua": { "alt": "Портрет у сонцезахисних окулярах з червоною помадою", "cap": "Фешн" },
-          "en": { "alt": "Portrait in sunglasses with red lipstick", "cap": "Fashion" } },
-        { "file": "karriladdy_20.jpg",
-          "ua": { "alt": "Дівчина в чорному жакеті з ланцюгами на вулиці міста", "cap": "Вулиця · Лукбук" },
-          "en": { "alt": "A woman in a black chain-trimmed jacket on a city street", "cap": "Street · Lookbook" } }
+        {
+          "file": "karriladdy_38.jpg",
+          "ua": {
+            "alt": "Фешн-зйомка на червоному тлі, модель у шкірі",
+            "cap": "Фешн"
+          },
+          "en": {
+            "alt": "Fashion shoot against a red backdrop, model in leather",
+            "cap": "Fashion"
+          }
+        },
+        {
+          "file": "karriladdy_35.jpg",
+          "ua": {
+            "alt": "Портрет у сонцезахисних окулярах з червоною помадою",
+            "cap": "Фешн"
+          },
+          "en": {
+            "alt": "Portrait in sunglasses with red lipstick",
+            "cap": "Fashion"
+          }
+        },
+        {
+          "file": "karriladdy_20.jpg",
+          "ua": {
+            "alt": "Дівчина в чорному жакеті з ланцюгами на вулиці міста",
+            "cap": "Вулиця · Лукбук"
+          },
+          "en": {
+            "alt": "A woman in a black chain-trimmed jacket on a city street",
+            "cap": "Street · Lookbook"
+          }
+        }
       ]
     }
   ],
-
   "quote": {
     "ua": "Я знімаю не моду — я знімаю {em}момент{/em}, коли людина перестає позувати і починає бути собою.",
     "en": "I don't shoot fashion — I shoot the {em}moment{/em} a person stops posing and starts being themselves."
   },
-
   "about": {
     "photo": "karina_about.jpg",
     "ua": {
@@ -85,7 +151,6 @@
       ]
     }
   },
-
   "journey": {
     "ua": {
       "title": "Дві сторони|{em}об'єктива{/em}",
@@ -104,93 +169,320 @@
       ]
     }
   },
-
   "services": [
-    { "ua": { "name": "Едиторіал", "desc": "Історії для журналів і медіа" }, "en": { "name": "Editorial", "desc": "Stories for magazines and media" } },
-    { "ua": { "name": "Фешн", "desc": "Для брендів і дизайнерів" }, "en": { "name": "Fashion", "desc": "For brands and designers" } },
-    { "ua": { "name": "Портрет", "desc": "Ви — без масок" }, "en": { "name": "Portrait", "desc": "You, unmasked" } },
-    { "ua": { "name": "Лукбук", "desc": "Колекції для сайту й соцмереж" }, "en": { "name": "Lookbook", "desc": "Collections for web and social" } },
-    { "ua": { "name": "Бекстейдж", "desc": "За лаштунками зйомок" }, "en": { "name": "Backstage", "desc": "Behind the scenes of a shoot" } },
-    { "ua": { "name": "Весілля", "desc": "Ваш день — без постановки" }, "en": { "name": "Wedding", "desc": "Your day, unstaged" } }
+    {
+      "ua": {
+        "name": "Едиторіал",
+        "desc": "Історії для журналів і медіа"
+      },
+      "en": {
+        "name": "Editorial",
+        "desc": "Stories for magazines and media"
+      }
+    },
+    {
+      "ua": {
+        "name": "Фешн",
+        "desc": "Для брендів і дизайнерів"
+      },
+      "en": {
+        "name": "Fashion",
+        "desc": "For brands and designers"
+      }
+    },
+    {
+      "ua": {
+        "name": "Портрет",
+        "desc": "Ви — без масок"
+      },
+      "en": {
+        "name": "Portrait",
+        "desc": "You, unmasked"
+      }
+    },
+    {
+      "ua": {
+        "name": "Лукбук",
+        "desc": "Колекції для сайту й соцмереж"
+      },
+      "en": {
+        "name": "Lookbook",
+        "desc": "Collections for web and social"
+      }
+    },
+    {
+      "ua": {
+        "name": "Бекстейдж",
+        "desc": "За лаштунками зйомок"
+      },
+      "en": {
+        "name": "Backstage",
+        "desc": "Behind the scenes of a shoot"
+      }
+    },
+    {
+      "ua": {
+        "name": "Весілля",
+        "desc": "Ваш день — без постановки"
+      },
+      "en": {
+        "name": "Wedding",
+        "desc": "Your day, unstaged"
+      }
+    }
   ],
-
   "prices": {
     "show": true,
     "currency": "₴",
     "items": [
-      { "from": 6000,  "ua": { "name": "Едиторіал", "details": "пів дня, 60+ кадрів" },        "en": { "name": "Editorial", "details": "half day, 60+ frames" } },
-      { "from": 12000, "ua": { "name": "Лукбук",    "details": "повний день, 150+ кадрів" },   "en": { "name": "Lookbook",  "details": "full day, 150+ frames" } },
-      { "from": 18000, "ua": { "name": "Весілля",   "details": "повний день, 300–400+ кадрів" }, "en": { "name": "Wedding",   "details": "full day, 300–400+ frames" } }
+      {
+        "from": 6000,
+        "ua": {
+          "name": "Едиторіал",
+          "details": "пів дня, 60+ кадрів"
+        },
+        "en": {
+          "name": "Editorial",
+          "details": "half day, 60+ frames"
+        }
+      },
+      {
+        "from": 12000,
+        "ua": {
+          "name": "Лукбук",
+          "details": "повний день, 150+ кадрів"
+        },
+        "en": {
+          "name": "Lookbook",
+          "details": "full day, 150+ frames"
+        }
+      },
+      {
+        "from": 18000,
+        "ua": {
+          "name": "Весілля",
+          "details": "повний день, 300–400+ кадрів"
+        },
+        "en": {
+          "name": "Wedding",
+          "details": "full day, 300–400+ frames"
+        }
+      }
     ],
     "note": {
       "ua": "Точна вартість залежить від задуму — напишіть, і я надішлю пропозицію.",
       "en": "The final price depends on your idea — message me and I'll send you a tailored proposal."
     }
   },
-
   "process": [
     {
-      "ua": { "title": "Бриф та {em}знайомство{/em}", "text": "Розповідаєте про задум — фешн-зйомка, лукбук бренду, портрет, весілля. Ділимось референсами, обговорюємо настрій. Знайомимось онлайн або за кавою." },
-      "en": { "title": "Brief & {em}first meeting{/em}", "text": "Tell me about your idea — a fashion shoot, a brand lookbook, a portrait, a wedding. We swap references and talk through the mood, online or over coffee." }
+      "ua": {
+        "title": "Бриф та {em}знайомство{/em}",
+        "text": "Розповідаєте про задум — фешн-зйомка, лукбук бренду, портрет, весілля. Ділимось референсами, обговорюємо настрій. Знайомимось онлайн або за кавою."
+      },
+      "en": {
+        "title": "Brief & {em}first meeting{/em}",
+        "text": "Tell me about your idea — a fashion shoot, a brand lookbook, a portrait, a wedding. We swap references and talk through the mood, online or over coffee."
+      }
     },
     {
-      "ua": { "title": "Бронювання", "text": "Підписуємо договір та фіксуємо дату внеском 30%. З цього моменту слот — ваш, інші запити на нього не приймаю." },
-      "en": { "title": "Booking", "text": "We sign a contract and secure the date with a 30% deposit. From that moment the slot is yours — I don't take any other requests for it." }
+      "ua": {
+        "title": "Бронювання",
+        "text": "Підписуємо договір та фіксуємо дату внеском 30%. З цього моменту слот — ваш, інші запити на нього не приймаю."
+      },
+      "en": {
+        "title": "Booking",
+        "text": "We sign a contract and secure the date with a 30% deposit. From that moment the slot is yours — I don't take any other requests for it."
+      }
     },
     {
-      "ua": { "title": "Підготовка", "text": "Розробляємо концепт, обираємо локацію — студія, вулиця, готель, маєток чи виїзд. Складаємо таймлайн, обговорюємо світло, образи, реквізит. За потреби раджу візажиста, стиліста, декоратора." },
-      "en": { "title": "Preparation", "text": "We shape the concept and choose the location — a studio, the street, a hotel, an estate or somewhere further away. We build a timeline and talk through light, looks and props. If you need one, I'll recommend a make-up artist, stylist or decorator." }
+      "ua": {
+        "title": "Підготовка",
+        "text": "Розробляємо концепт, обираємо локацію — студія, вулиця, готель, маєток чи виїзд. Складаємо таймлайн, обговорюємо світло, образи, реквізит. За потреби раджу візажиста, стиліста, декоратора."
+      },
+      "en": {
+        "title": "Preparation",
+        "text": "We shape the concept and choose the location — a studio, the street, a hotel, an estate or somewhere further away. We build a timeline and talk through light, looks and props. If you need one, I'll recommend a make-up artist, stylist or decorator."
+      }
     },
     {
-      "ua": { "title": "Зйомка", "text": "Я з вами на знімальному дні — година студії, лукбук-сесія, повний день весілля. Працюю тихо й ненав'язливо, ловлю справжні емоції без надмірних постановок." },
-      "en": { "title": "The shoot", "text": "I'm with you on the day — an hour in the studio, a lookbook session, a full wedding day. I work quietly and unobtrusively, catching real emotion without heavy-handed posing." }
+      "ua": {
+        "title": "Зйомка",
+        "text": "Я з вами на знімальному дні — година студії, лукбук-сесія, повний день весілля. Працюю тихо й ненав'язливо, ловлю справжні емоції без надмірних постановок."
+      },
+      "en": {
+        "title": "The shoot",
+        "text": "I'm with you on the day — an hour in the studio, a lookbook session, a full wedding day. I work quietly and unobtrusively, catching real emotion without heavy-handed posing."
+      }
     },
     {
-      "ua": { "title": "Магія {em}обробки{/em}", "text": "Авторська кольорокорекція та ретуш кожного кадру. Готова приватна галерея — від кількох днів для едиторіалу до 4–6 тижнів для весільного повного дня." },
-      "en": { "title": "The art of the {em}edit{/em}", "text": "Signature colour grading and retouching on every frame. Your private gallery is ready in anything from a few days for an editorial to 4–6 weeks for a full wedding day." }
+      "ua": {
+        "title": "Магія {em}обробки{/em}",
+        "text": "Авторська кольорокорекція та ретуш кожного кадру. Готова приватна галерея — від кількох днів для едиторіалу до 4–6 тижнів для весільного повного дня."
+      },
+      "en": {
+        "title": "The art of the {em}edit{/em}",
+        "text": "Signature colour grading and retouching on every frame. Your private gallery is ready in anything from a few days for an editorial to 4–6 weeks for a full wedding day."
+      }
     }
   ],
-
   "faq": [
     {
-      "ua": { "q": "Як забронювати зйомку?", "a": "Пишете в Telegram або Instagram. Обговорюємо концепт, я надсилаю договір. Дата фіксується після підписання та внесення передоплати 30% — інші запити на цей слот не приймаю." },
-      "en": { "q": "How do I book a shoot?", "a": "Message me on Telegram or Instagram. We talk through the concept and I send you a contract. The date is secured once it's signed and the 30% deposit is paid — after that, I don't take other requests for that slot." }
+      "ua": {
+        "q": "Як забронювати зйомку?",
+        "a": "Пишете в Telegram або Instagram. Обговорюємо концепт, я надсилаю договір. Дата фіксується після підписання та внесення передоплати 30% — інші запити на цей слот не приймаю."
+      },
+      "en": {
+        "q": "How do I book a shoot?",
+        "a": "Message me on Telegram or Instagram. We talk through the concept and I send you a contract. The date is secured once it's signed and the 30% deposit is paid — after that, I don't take other requests for that slot."
+      }
     },
     {
-      "ua": { "q": "Студія, локація чи виїзд?", "a": "Працюю по всій Україні: у студіях, на локаціях і з виїздом, а також у Європі. Для едиторіал-зйомок можу запропонувати референсні локації — вулиці старого Парижа, музейні зали, дзеркальні зали. Для лукбука зазвичай беремо нейтральну студію або фірмовий простір бренду." },
-      "en": { "q": "Studio, location or travel?", "a": "I work all over Ukraine, in studios, on location and on the road, and across Europe. For editorials I can suggest reference locations — old Paris streets, museum halls, mirrored rooms. Lookbooks usually happen in a neutral studio or in the brand's own space." }
+      "ua": {
+        "q": "Студія, локація чи виїзд?",
+        "a": "Працюю по всій Україні: у студіях, на локаціях і з виїздом, а також у Європі. Для едиторіал-зйомок можу запропонувати референсні локації — вулиці старого Парижа, музейні зали, дзеркальні зали. Для лукбука зазвичай беремо нейтральну студію або фірмовий простір бренду."
+      },
+      "en": {
+        "q": "Studio, location or travel?",
+        "a": "I work all over Ukraine, in studios, on location and on the road, and across Europe. For editorials I can suggest reference locations — old Paris streets, museum halls, mirrored rooms. Lookbooks usually happen in a neutral studio or in the brand's own space."
+      }
     },
     {
-      "ua": { "q": "Через скільки часу будуть готові фото?", "a": "Відбір для едиторіалу — 1–3 дні, повна галерея 1–2 тижні. Лукбук бренду — повна добірка за 2–3 тижні. Весільний день — прев'ю за 7 днів, повна галерея 4–6 тижнів. Якщо потрібно швидко в редакцію — можу пришвидшити." },
-      "en": { "q": "How soon will the photos be ready?", "a": "Editorial selects in 1–3 days, the full gallery in 1–2 weeks. A brand lookbook — the complete set in 2–3 weeks. A wedding day — a preview within 7 days, the full gallery in 4–6 weeks. If an editor needs it fast, I can speed things up." }
+      "ua": {
+        "q": "Через скільки часу будуть готові фото?",
+        "a": "Відбір для едиторіалу — 1–3 дні, повна галерея 1–2 тижні. Лукбук бренду — повна добірка за 2–3 тижні. Весільний день — прев'ю за 7 днів, повна галерея 4–6 тижнів. Якщо потрібно швидко в редакцію — можу пришвидшити."
+      },
+      "en": {
+        "q": "How soon will the photos be ready?",
+        "a": "Editorial selects in 1–3 days, the full gallery in 1–2 weeks. A brand lookbook — the complete set in 2–3 weeks. A wedding day — a preview within 7 days, the full gallery in 4–6 weeks. If an editor needs it fast, I can speed things up."
+      }
     },
     {
-      "ua": { "q": "В якому форматі віддаєте файли?", "a": "JPEG у повній роздільній здатності для онлайну й друку. RAW під замовлення для редакцій. Доступ через приватну онлайн-галерею з можливістю завантаження. Для весіль додатково USB-носій у дерев'яному боксі." },
-      "en": { "q": "What format are the files in?", "a": "Full-resolution JPEGs for web and print. RAW files on request for publications. Everything is delivered through a private online gallery with downloads. Weddings also come with a USB drive in a wooden box." }
+      "ua": {
+        "q": "В якому форматі віддаєте файли?",
+        "a": "JPEG у повній роздільній здатності для онлайну й друку. RAW під замовлення для редакцій. Доступ через приватну онлайн-галерею з можливістю завантаження. Для весіль додатково USB-носій у дерев'яному боксі."
+      },
+      "en": {
+        "q": "What format are the files in?",
+        "a": "Full-resolution JPEGs for web and print. RAW files on request for publications. Everything is delivered through a private online gallery with downloads. Weddings also come with a USB drive in a wooden box."
+      }
     }
   ],
-
   "gallery": [
-    { "file": "karriladdy_00.jpg", "circled": false, "ua": "Чорно-біле весільне фото: наречена у фаті поруч із нареченим", "en": "Black-and-white wedding photo: the bride in a veil beside the groom" },
-    { "file": "karriladdy_13.jpg", "circled": true, "mark": "circle", "ua": "Чорно-білий крупний план, напружений погляд", "en": "Black-and-white close-up with an intense gaze" },
-    { "file": "karriladdy_01.jpg", "circled": false, "ua": "Крупний план обличчя в теплому золотому світлі", "en": "Close-up of a face in warm golden light" },
-    { "file": "karriladdy_09.jpg", "circled": false, "ua": "Чорно-біле фото: постать під вуличною аркою", "en": "Black-and-white photo: a figure beneath a street archway" },
-    { "file": "karriladdy_05.jpg", "circled": false, "ua": "Кадр із червоною кулькою у формі серця", "en": "A frame with a red heart-shaped balloon" },
-    { "file": "karriladdy_26.jpg", "circled": false, "ua": "Чорно-білий силует у променях світла", "en": "Black-and-white silhouette in shafts of light" },
-    { "file": "karriladdy_35.jpg", "circled": true, "mark": "tick", "ua": "Портрет у сонцезахисних окулярах з червоною помадою", "en": "Portrait in sunglasses with red lipstick" },
-    { "file": "karriladdy_10.jpg", "circled": false, "ua": "Чорно-білий фешн-портрет", "en": "Black-and-white fashion portrait" },
-    { "file": "karriladdy_15.jpg", "circled": true, "mark": "circle2", "ua": "Чорно-біле фото вінчання в церкві", "en": "Black-and-white photo of a church wedding ceremony" },
-    { "file": "karriladdy_07.jpg", "circled": false, "ua": "Фешн-кадр із золотим боді-артом на шкірі", "en": "Fashion shot with gold body art on the skin" },
-    { "file": "karriladdy_41.jpg", "circled": false, "ua": "Чорно-білий портрет у білому костюмі", "en": "Black-and-white portrait in a white suit" },
-    { "file": "karriladdy_38.jpg", "circled": true, "mark": "circle", "ua": "Фешн-кадр у шкірі на червоному тлі", "en": "Fashion shot in leather against a red backdrop" },
-    { "file": "karriladdy_11.jpg", "circled": false, "ua": "Чорно-білий портрет", "en": "Black-and-white portrait" },
-    { "file": "karriladdy_20.jpg", "circled": false, "ua": "Вулична зйомка: образ у чорному", "en": "Street shoot: an all-black look" },
-    { "file": "karriladdy_03.jpg", "circled": false, "ua": "Модель у лляному костюмі та окулярах на катері в морі", "en": "Model in a linen suit and sunglasses on a boat at sea" },
-    { "file": "karriladdy_16.jpg", "circled": false, "ua": "Чорно-білий фешн-кадр", "en": "Black-and-white fashion shot" },
-    { "file": "karriladdy_31.jpg", "circled": true, "mark": "circle2", "ua": "Чорно-білий портрет при натуральному світлі", "en": "Black-and-white portrait in natural light" },
-    { "file": "karriladdy_37.jpg", "circled": false, "ua": "Кольоровий фешн-кадр у студії", "en": "Colour fashion shot in the studio" }
+    {
+      "file": "karriladdy_00.jpg",
+      "circled": false,
+      "ua": "Чорно-біле весільне фото: наречена у фаті поруч із нареченим",
+      "en": "Black-and-white wedding photo: the bride in a veil beside the groom"
+    },
+    {
+      "file": "karriladdy_13.jpg",
+      "circled": true,
+      "mark": "circle",
+      "ua": "Чорно-білий крупний план, напружений погляд",
+      "en": "Black-and-white close-up with an intense gaze"
+    },
+    {
+      "file": "karriladdy_01.jpg",
+      "circled": false,
+      "ua": "Крупний план обличчя в теплому золотому світлі",
+      "en": "Close-up of a face in warm golden light"
+    },
+    {
+      "file": "karriladdy_09.jpg",
+      "circled": false,
+      "ua": "Чорно-біле фото: постать під вуличною аркою",
+      "en": "Black-and-white photo: a figure beneath a street archway"
+    },
+    {
+      "file": "karriladdy_05.jpg",
+      "circled": false,
+      "ua": "Кадр із червоною кулькою у формі серця",
+      "en": "A frame with a red heart-shaped balloon"
+    },
+    {
+      "file": "karriladdy_26.jpg",
+      "circled": false,
+      "ua": "Чорно-білий силует у променях світла",
+      "en": "Black-and-white silhouette in shafts of light"
+    },
+    {
+      "file": "karriladdy_35.jpg",
+      "circled": true,
+      "mark": "tick",
+      "ua": "Портрет у сонцезахисних окулярах з червоною помадою",
+      "en": "Portrait in sunglasses with red lipstick"
+    },
+    {
+      "file": "karriladdy_10.jpg",
+      "circled": false,
+      "ua": "Чорно-білий фешн-портрет",
+      "en": "Black-and-white fashion portrait"
+    },
+    {
+      "file": "karriladdy_15.jpg",
+      "circled": true,
+      "mark": "circle2",
+      "ua": "Чорно-біле фото вінчання в церкві",
+      "en": "Black-and-white photo of a church wedding ceremony"
+    },
+    {
+      "file": "karriladdy_07.jpg",
+      "circled": false,
+      "ua": "Фешн-кадр із золотим боді-артом на шкірі",
+      "en": "Fashion shot with gold body art on the skin"
+    },
+    {
+      "file": "karriladdy_41.jpg",
+      "circled": false,
+      "ua": "Чорно-білий портрет у білому костюмі",
+      "en": "Black-and-white portrait in a white suit"
+    },
+    {
+      "file": "karriladdy_38.jpg",
+      "circled": true,
+      "mark": "circle",
+      "ua": "Фешн-кадр у шкірі на червоному тлі",
+      "en": "Fashion shot in leather against a red backdrop"
+    },
+    {
+      "file": "karriladdy_11.jpg",
+      "circled": false,
+      "ua": "Чорно-білий портрет",
+      "en": "Black-and-white portrait"
+    },
+    {
+      "file": "karriladdy_20.jpg",
+      "circled": false,
+      "ua": "Вулична зйомка: образ у чорному",
+      "en": "Street shoot: an all-black look"
+    },
+    {
+      "file": "karriladdy_03.jpg",
+      "circled": false,
+      "ua": "Модель у лляному костюмі та окулярах на катері в морі",
+      "en": "Model in a linen suit and sunglasses on a boat at sea"
+    },
+    {
+      "file": "karriladdy_16.jpg",
+      "circled": false,
+      "ua": "Чорно-білий фешн-кадр",
+      "en": "Black-and-white fashion shot"
+    },
+    {
+      "file": "karriladdy_31.jpg",
+      "circled": true,
+      "mark": "circle2",
+      "ua": "Чорно-білий портрет при натуральному світлі",
+      "en": "Black-and-white portrait in natural light"
+    },
+    {
+      "file": "karriladdy_37.jpg",
+      "circled": false,
+      "ua": "Кольоровий фешн-кадр у студії",
+      "en": "Colour fashion shot in the studio"
+    }
   ],
-
   "ui": {
     "ua": {
       "langGroup": "Мова сайту",
@@ -214,7 +506,11 @@
       "pickPkgAria": "Записатися на пакет «{pkg}»",
       "processLabel": "Процес",
       "processTitle": "Від заявки|до {em}галереї{/em}",
-      "stepForms": ["крок", "кроки", "кроків"],
+      "stepForms": [
+        "крок",
+        "кроки",
+        "кроків"
+      ],
       "faqLabel": "Часті питання",
       "faqTitle": "Питання.",
       "contactTitle": "Напишіть|мені.",
@@ -256,7 +552,10 @@
       "pickPkgAria": "Book the {pkg} package",
       "processLabel": "Process",
       "processTitle": "From hello|to {em}gallery{/em}",
-      "stepForms": ["step", "steps"],
+      "stepForms": [
+        "step",
+        "steps"
+      ],
       "faqLabel": "FAQ",
       "faqTitle": "Questions.",
       "contactTitle": "Get in|touch.",
@@ -276,5 +575,9 @@
       "prev": "Previous frame",
       "next": "Next frame"
     }
+  },
+  "gift": {
+    "photo": "karina_gift.jpg",
+    "_note": "Сюрприз для Каріни, видно лише за посиланням ?for=karina"
   }
 }

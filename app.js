@@ -207,7 +207,7 @@
   };
   function youFrame() {
     if (!SURPRISE) return '';
-    var g = GIFT[LANG] || GIFT.ua, photo = (DATA.about && DATA.about.photo) || 'karina_about.jpg';
+    var g = GIFT[LANG] || GIFT.ua, photo = (DATA.gift && DATA.gift.photo) || (DATA.about && DATA.about.photo) || 'karina_about.jpg';
     return '<div class="fr fr--you" data-mark aria-label="' + esc(g.you) + '">' +
       '<span class="ed" aria-hidden="true"><b>KODAK 400TX</b></span>' + img(photo, g.you, true) +
       '<span class="no" aria-hidden="true"><b>★</b><b>▸ ★A</b></span>' +
