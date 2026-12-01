@@ -2,24 +2,24 @@
   "name": "Karina Zakharash Photography",
   "short_name": "Karina Z.",
   "lang": "uk",
-  "start_url": "/C:/Program Files/Git/karina-preview/",
-  "scope": "/C:/Program Files/Git/karina-preview/",
+  "start_url": "/karina-preview/",
+  "scope": "/karina-preview/",
   "display": "minimal-ui",
   "background_color": "#8d2f2a",
   "theme_color": "#8d2f2a",
   "icons": [
     {
-      "src": "/C:/Program Files/Git/karina-preview/icon-192.png",
+      "src": "/karina-preview/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/C:/Program Files/Git/karina-preview/icon-512.png",
+      "src": "/karina-preview/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "/C:/Program Files/Git/karina-preview/icon-512.png",
+      "src": "/karina-preview/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
