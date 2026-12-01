@@ -620,6 +620,11 @@ footer .foot__nap a{color:inherit;text-underline-offset:3px}
 .nf__links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
 .nf__links a:not(.btn){display:inline-block;padding:10px 0 4px;border-bottom:2px solid currentColor;font:700 22px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
 
+/* ---------- DEMO build only (build.mjs --demo): a ribbon nobody can mistake for the real site ---------- */
+.demo-ribbon{position:fixed;z-index:60;left:0;bottom:calc(84px + env(safe-area-inset-bottom));margin:0;padding:7px 12px;background:#f2c200;color:#111;
+  font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+@media (min-width:900px){.demo-ribbon{bottom:16px}}
+
 @media (prefers-reduced-motion:reduce){
   .sbar,.svc__go,.roll__n i,.lb-prog i{transition:none}
 }
