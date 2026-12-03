@@ -471,9 +471,12 @@ body.is-error>header,body.is-error>main,body.is-error>footer,body.is-error>.stic
 picture{display:contents}
 .defs{position:absolute}
 a.fr{text-decoration:none}
-/* first-paint guess for giant lines from characters per line (--n); app.js then sets the exact size */
-.fit{--fs:min(calc((100vw - 2 * var(--pad)) / var(--n, 8) * 1.8), 42vh)}
-@media (min-width:900px){.fit{--fs:min(calc((50vw - 2 * var(--pad)) / var(--n, 8) * 1.8), 160px, 16vh)}}
+/* Giant lines before app.js measures them: size from the heading's OWN width (container query units) and the
+   characters per line (--n), so even without JS a line is never wider than its box and cannot widen a grid column
+   or the page. app.js then sets the exact size. */
+.fitbox{container-type:inline-size}
+.fit{--fs:min(calc(100cqi / var(--n, 8) * 1.75), 42vh)}
+@media (min-width:900px){.fit{--fs:min(calc(100cqi / var(--n, 8) * 1.75), 160px, 16vh)}}
 /* sheet edge text: "Kodak 400TX" and the location are one line on laptops; on phones the longer location
    («Вінниця · Україна · Європа») goes on its own right-aligned line instead of wrapping mid-phrase */
 .si-r i{font-style:normal}
@@ -505,8 +508,12 @@ a.fr{text-decoration:none}
 .svc--link:hover .svc__go{transform:translateX(4px)}
 
 /* ---------- HOME: ARCHIVE OF ROLLS ---------- */
-.arch{padding:56px var(--pad) 0}
+/* its own section right after #work (same bone colour, so it reads as part of the portfolio block);
+   everything inside is clipped to the section: nothing here can widen the page */
+.arch{padding:0 var(--pad) 64px;overflow:hidden;overflow:clip}
 .arch>.st__no{margin-bottom:0}
+.roll>*{min-width:0}
+.roll__strip{overflow:hidden}
 .arch__list{list-style:none;margin:0;padding:0;border-bottom:2px solid var(--ink)}
 .arch__list li+li{border-top:2px solid var(--ink)}
 .roll{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"meta meta" "strip strip" "name n";gap:12px 16px;padding:18px 0 20px;color:inherit;text-decoration:none}
@@ -630,7 +637,7 @@ footer .foot__nap a{color:inherit;text-underline-offset:3px}
 }
 
 @media (min-width:900px){
-  .arch{grid-column:1/-1;padding:120px var(--pad) 0}
+  .arch{padding:0 var(--pad) 120px}
   .roll{grid-template-columns:11rem minmax(0,4fr) minmax(0,5fr) 5rem;grid-template-areas:"meta name strip n";align-items:center;gap:32px;padding:24px 0}
   .roll__meta{align-self:start;padding-top:6px}
   .roll__n{justify-self:end;font-size:clamp(28px,2.4vw,40px)}
